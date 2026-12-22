@@ -8,4 +8,4 @@ Có phải kéo ngang mới đọc hết trang	Có	Không
 font-size của h1 ở cỡ Trung bình / cỡ Lớn	30 px / 30 px	30 px / 37,5 px
 2. Giải thích
 Vì sao khung đặt lịch rộng 100% mà vẫn tràn? Mặc định box-sizing là content-box, nên width: 100% chỉ tính phần nội dung (960 px, bằng main); đệm 24 px và viền 2 px mỗi bên được cộng thêm thành 960 + 48 + 4 = 1012 px, và bản thân main rộng cố định 960 px cũng đã lớn hơn màn hình 390 px.
-Vì sao đệm, viền giữ px vẫn ổn khi chữ lớn theo cài đặt? Đệm và viền chỉ là khoảng trống và đường kẻ, không quyết định cỡ chữ; khung không bị đặt chiều cao cố định nên tự cao thêm để chứa chữ lớn (rem), còn với border-box thì đệm, viền nằm trong bề rộng đã đặt nên không làm khung tràn ngang.
+Vì sao đệm, viền giữ px vẫn ổn khi chữ lớn theo cài đặt? Đệm và viền chỉ là khoảng trống và đường kẻ, không quyết định cỡ chữ; khung không bị đặt chiều cao cố định nên tự cao thêm để chứa chữ lớn (rem), còn với border-box thì đệm, viền nằm trong bề rộng đã đặt nên không làm khung tràn ngang..
